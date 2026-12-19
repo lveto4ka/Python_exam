@@ -1,0 +1,26 @@
+##gff-version 3
+scaf1	s	gene	1000	2000	.	+	.	ID=gene1
+scaf1	s	exon	1000	1400	.	+	.	Parent=gene1
+scaf1	s	exon	1600	2000	.	+	.	Parent=gene1
+scaf1	s	CDS	1100	1300	.	+	0	Parent=gene1
+scaf1	s	CDS	1650	1900	.	+	0	Parent=gene1
+scaf1	s	gene	4000	5000	.	-	.	ID=gene2
+scaf1	s	exon	4000	4400	.	-	.	Parent=gene2
+scaf1	s	exon	4600	5000	.	-	.	Parent=gene2
+scaf1	s	CDS	4110	4300	.	-	0	Parent=gene2
+scaf1	s	CDS	4650	4890	.	-	0	Parent=gene2
+scaf1	s	gene	7000	8000	.	+	.	ID=gene3
+scaf1	s	exon	7000	7400	.	+	.	Parent=gene3
+scaf1	s	exon	7600	8000	.	+	.	Parent=gene3
+scaf1	s	CDS	7120	7300	.	+	0	Parent=gene3
+scaf1	s	CDS	7650	7880	.	+	0	Parent=gene3
+scaf1	s	gene	10000	11000	.	-	.	ID=gene4
+scaf1	s	exon	10000	10400	.	-	.	Parent=gene4
+scaf1	s	exon	10600	11000	.	-	.	Parent=gene4
+scaf1	s	CDS	10130	10300	.	-	0	Parent=gene4
+scaf1	s	CDS	10650	10870	.	-	0	Parent=gene4
+scaf1	s	gene	13000	14000	.	+	.	ID=gene5
+scaf1	s	exon	13000	13400	.	+	.	Parent=gene5
+scaf1	s	exon	13600	14000	.	+	.	Parent=gene5
+scaf1	s	CDS	13140	13300	.	+	0	Parent=gene5
+scaf1	s	CDS	13650	13860	.	+	0	Parent=gene5
